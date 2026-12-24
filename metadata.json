@@ -1,0 +1,6 @@
+{
+  "name": "Gift Allocation Pro",
+  "description": "Role-based gift inventory, token allocation, live photo and OTP verification, and distribution tracking app in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
